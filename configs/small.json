@@ -1,0 +1,10 @@
+{
+  "embedding_dim": 32,
+  "num_heads": 2,
+  "num_layers": 3,
+  "kb_slots": 8,
+  "query_slots": 2,
+  "template_slots": 4,
+  "hidden_dim": 128,
+  "max_history": 128
+}

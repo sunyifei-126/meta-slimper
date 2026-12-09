@@ -1,0 +1,51 @@
+{
+  "user_sparse": [
+    {
+      "name": "user_id",
+      "vocabulary_size": 66,
+      "embedding_name": null,
+      "pooling": "mean"
+    },
+    {
+      "name": "interests",
+      "vocabulary_size": 10,
+      "embedding_name": "category",
+      "pooling": "mean"
+    }
+  ],
+  "candidate_sparse": [
+    {
+      "name": "item_id",
+      "vocabulary_size": 130,
+      "embedding_name": null,
+      "pooling": "mean"
+    },
+    {
+      "name": "category",
+      "vocabulary_size": 10,
+      "embedding_name": null,
+      "pooling": "mean"
+    }
+  ],
+  "event_sparse": [
+    {
+      "name": "item_id",
+      "vocabulary_size": 130,
+      "embedding_name": null,
+      "pooling": "mean"
+    },
+    {
+      "name": "category",
+      "vocabulary_size": 10,
+      "embedding_name": null,
+      "pooling": "mean"
+    }
+  ],
+  "user_dense_dim": 2,
+  "candidate_dense_dim": 2,
+  "tasks": [
+    "click",
+    "engage"
+  ],
+  "num_actions": 4
+}
